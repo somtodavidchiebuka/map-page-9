@@ -16,7 +16,7 @@ body {
 /* NAVIGATION */
 
 .navbar {
-    background-color: #172B3A;
+    background-color: rgb(64, 16, 13);
     padding: 15px 25px;
 }
 
@@ -25,18 +25,26 @@ body {
     color: #6DD6C0 !important;
 }
 
+.nav-item :hover{
+    color: #6DD6C0 ;
+}
+
 
 /* SIDEBAR */
 
 .sidebar {
-    background-color: #F4F7F8;
+    background-color: #012c18;
     padding: 30px 20px;
     min-height: calc(100vh - 65px);
 }
 
 .sidebar h4 {
     font-weight: 700;
-    color: #172B3A;
+    color: #6DD6C0 ;
+}
+
+.mt-4 {
+    color: #6DD6C0 ;
 }
 
 .search-btn {
