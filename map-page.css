@@ -10,6 +10,7 @@
 body {
     font-family: Arial, sans-serif;
     overflow-x: hidden;
+    color: #012c18;
 }
 
 
@@ -99,6 +100,10 @@ body {
     border: none;
 }
 
+.map-container {
+    color: #012c18;
+}
+
 
 
 /* ZOOM CONTROLS */
@@ -132,8 +137,5 @@ body {
         min-height: 400px;
     }
 
-    .navbar {
-        padding: 12px 15px;
-    }
-
 }
+
